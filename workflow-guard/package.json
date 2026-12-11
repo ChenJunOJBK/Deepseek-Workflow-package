@@ -1,0 +1,37 @@
+{
+  "name": "dsh-workflow-guard",
+  "version": "0.2.0",
+  "description": "Deterministic workflow guard for DeepSeek Harness: deny catastrophic commands, feed syntax failures back to the model, require verification before a turn stops, and inject shared conventions into each session.",
+  "type": "module",
+  "main": "./index.js",
+  "scripts": {
+    "test": "node --test --test-isolation=none \"test/*.test.mjs\""
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/en.json": "./locale/en.json",
+    "./locale/zh.json": "./locale/zh.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "locale",
+    "icon.svg",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh.md",
+    "docs"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "workflow", "guard", "hooks"],
+  "engines": {
+    "dsh": ">=0.2.2-rc.5"
+  },
+  "license": "MIT"
+}

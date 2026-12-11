@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "工作流护栏",
+    "description": "确定性护栏：拦截灾难性命令、把语法错误作为反馈喂回模型、收尾前要求先跑验证。",
+    "detail": "四条运行期接缝，不依赖提示词。agent/created 时把通用协作约定作为模型上下文注入一次（conventions.enabled 可关，conventions.text 可整体覆盖）；tools/pre-execute 对灾难性与不可逆命令执行拒绝或询问；tools/post-execute 对每次编辑的 JS/JSON 文件跑语法快检，失败时把错误变成纠错反馈；agent/turn-stopping 在改动未被测试验证前让本轮继续（受 maxSteers 上限约束）。插件自身异常默认放行（failOpen）。"
+  }
+}

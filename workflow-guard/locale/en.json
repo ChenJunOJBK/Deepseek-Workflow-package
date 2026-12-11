@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Workflow Guard",
+    "description": "Deterministic guard rails: deny catastrophic shell commands, feed syntax errors back to the model, and require a verification run before a turn stops.",
+    "detail": "Four seams, no prompt wording involved. On agent/created the shared conventions are injected once as model-facing context (disable with conventions.enabled, override the whole text with conventions.text). tools/pre-execute denies or asks on catastrophic and irreversible commands. tools/post-execute runs a syntax quick check on every edited JS/JSON file and turns a failure into corrective feedback. agent/turn-stopping keeps the turn open until the changed files were verified by a test run (bounded by maxSteers). Failures inside the plugin are fail-open by default."
+  }
+}

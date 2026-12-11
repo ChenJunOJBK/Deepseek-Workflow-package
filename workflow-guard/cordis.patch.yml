@@ -1,0 +1,15 @@
+# Workflow Guard 的默认行。安装后可在插件详情页改配置；
+# 手改本文件不会生效，请用 plugin_manager 的 set_plugin 或详情页表单。
+- insert:
+    - id: workflow-guard
+      name: dsh-workflow-guard
+      config:
+        mode: enforce
+        failOpen: true
+        conventions:
+          enabled: true
+        quickCheck:
+          enabled: true
+        turnStop:
+          enabled: true
+          maxSteers: 2
